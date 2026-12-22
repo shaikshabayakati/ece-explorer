@@ -1,4 +1,4 @@
-# ECE Explorer
+# ECe
 
 A six-week introduction to electronics and communication engineering. Build a circuit, program a microcontroller, and sample the paths from robotics and IoT to chips and wireless systems. The core course takes about **four hours per week**. You can complete it without buying hardware.
 
